@@ -825,6 +825,9 @@
 - [That Don't Impress Me Much](https://www.youtube.com/watch?v=mqFLXayD6e8)
 - [Up!](https://www.youtube.com/watch?v=-FMhUNSIxks)
 
+## Sheryl Crow
+- [If it makes you happy](https://www.youtube.com/watch?v=dyihQtBes1I)
+
 ## Shocking Blue
 - [Venus](https://www.youtube.com/watch?v=8LhkyyCvUHk)
  
