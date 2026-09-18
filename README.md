@@ -911,6 +911,7 @@
 - [Jungle (Live)](https://www.youtube.com/watch?v=joq114XAPM8) 
 
 ## Tears For Fears
+- [Everybody Wants To Rule The World](https://www.youtube.com/watch?v=aGCdLKXNF3w)
 - [Shout](https://www.youtube.com/watch?v=Ye7FKc1JQe4)
 - [Woman In Chains](https://www.youtube.com/watch?v=O5-c79LQ3aM)
 
