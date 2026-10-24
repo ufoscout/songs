@@ -52,6 +52,9 @@
 ## a-ha
 - [Take On Me](https://www.youtube.com/watch?v=djV11Xbc914)
 
+## Alannah Myles
+- [Black Velvet](https://www.youtube.com/watch?v=tT4d1LQy4es)
+
 ## Alberto Fortis
 - [Settembre](https://www.youtube.com/watch?v=ptwA58W_MEs)
 
@@ -98,9 +101,12 @@
 ## Ben E. King
 - [Stand by me](https://www.youtube.com/watch?v=hwZNL7QVJjE)
 
+## Berlin
+- [Take my breath away](https://www.youtube.com/watch?v=Bx51eegLTY8)
+
 ## Beyoncé
 - [Texas Hold 'em](https://www.youtube.com/watch?v=ycwtqqhV6UE)
-
+  
 ## Billy Idol
 - [Dancing with myself](https://www.youtube.com/watch?v=FG1NrQYXjLU)
 - [Eyes Without A Face](https://www.youtube.com/watch?v=9OFpfTd0EIs)
@@ -306,6 +312,9 @@
 - [Tutta mia la città](https://www.youtube.com/watch?v=UBGN8TbGWtA)
 - [Un angelo blu](https://www.youtube.com/watch?v=eP_2agr-gyQ)
 
+## Eric Carmen
+- [Hungry Eyes](https://www.youtube.com/watch?v=2ssCL292DQA)
+
 ## Eurythmics
 - [Sweet Dreams (Are Made Of This)](https://www.youtube.com/watch?v=qeMFqkcPYcg)
 
@@ -459,6 +468,11 @@
 ## Joan Jett and the Blackhearts
 - [I love Rock'n roll](https://www.youtube.com/watch?v=d9jhDwxt22Y)
 - [I Hate Myself for Loving You](https://www.youtube.com/watch?v=bpNw7jYkbVc)
+
+
+## Joan Osborne
+- [One Of Us](https://www.youtube.com/watch?v=aDdOnl0bHO4) 
+
 
 ## John Lennon
 - [Imagine](https://www.youtube.com/watch?v=YkgkThdzX-8)
@@ -806,6 +820,14 @@
 ## Robert Tepper
 - [No Easy Way out](https://www.youtube.com/watch?v=rOXaPE6gklI)
 
+## Roxette
+- [Fading Like A Flower](https://www.youtube.com/watch?v=nug4fi_L4JY)
+- [How Do You Do!](https://www.youtube.com/watch?v=nx2iLOvP0rM)
+- [It Must Have Been Love](https://www.youtube.com/watch?v=k2C5TjS2sh4)
+- [Listen to Your Heart](https://www.youtube.com/watch?v=dpfbKWoBpRw)
+- [Spending My Time](https://www.youtube.com/watch?v=4jJuCi8EMh4)
+- [The Look](https://www.youtube.com/watch?v=eAByAzEkI1c)
+
 ## Roy Orbison
 - [I Drove All Night](https://www.youtube.com/watch?v=m5N9IHqqGcA)
 - [Oh, Pretty Woman](https://www.youtube.com/watch?v=_PLq0_7k1jk)
@@ -891,6 +913,9 @@
 ## Survivor
 - [Burning Heart](https://www.youtube.com/watch?v=Kc71KZG87X4)
 - [Eye Of The Tiger](https://www.youtube.com/watch?v=btPJPFnesV4)
+
+## Suzanne Vega
+- [Luka](https://www.youtube.com/watch?v=VZt7J0iaUD0)
 
 ## Sweet
 - [Action](https://www.youtube.com/watch?v=zM0IWyQ5zcg)
