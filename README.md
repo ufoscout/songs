@@ -504,6 +504,9 @@
 - [Walking On Sunshine](https://www.youtube.com/watch?v=iPUmE-tne5U)
 - [Walking On Sunshine (Lyrics - Better Audio)](https://www.youtube.com/watch?v=qK5KhQG06xU)
 
+## Kenny Rogers
+- [Just Dropped In (To See What Condition My Condition Was In)](https://www.youtube.com/watch?v=oTr72tmN7Os)
+
 ## Kid Rock
 - [All Summer Long](https://www.youtube.com/watch?v=aSkFygPCTwE)
 - [Born Free](https://www.youtube.com/watch?v=bu3rsha1ZtI)
